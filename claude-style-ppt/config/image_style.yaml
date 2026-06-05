@@ -1,0 +1,24 @@
+# 生图全局风格 —— 拼接在每个内容 prompt 之后，保证全套配图统一 Claude 沉稳暖纸调
+# 体现 Claude 叙事：安静、克制、有人文温度，沉稳而非鲜艳
+style_suffix: >-
+  refined editorial illustration, warm cream paper texture background (#FAF9F5),
+  soft muted earthy palette, terracotta red (#A6645A) and warm taupe (#8B7355) accents,
+  subtle linen-grey neutral tones, restrained sophisticated hand-drawn style,
+  calm quiet contemplative mood, generous negative space, minimal balanced composition,
+  matte finish, no vivid saturated colors, no neon, no cold blue or green,
+  no text, no logos, no watermarks
+
+# image_bg_overlay 这类背景图额外注入（更暗、适合压字）
+overlay_extra: "darker atmospheric tones, suitable for text overlay, cinematic"
+
+# size_key -> 像素 [w, h]
+sizes:
+  square: [1024, 1024]
+  portrait: [1024, 1280]
+  wide: [1920, 1080]
+
+# Unsplash 兜底图的 Claude 调色滤镜
+unsplash_filter:
+  desaturate: 0.15      # 降饱和 15%
+  warm_overlay_hex: "A6645A"
+  warm_overlay_alpha: 0.05

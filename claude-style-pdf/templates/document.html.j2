@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{ meta.language|default('zh-CN') }}">
+<head>
+<meta charset="utf-8">
+<title>{{ meta.title|default('文档') }}</title>
+<style>{{ css }}</style>
+</head>
+<body class="{{ body_class }}">
+
+{% if show_cover %}
+<section class="cover">
+  {{ rings_svg|safe }}
+  <h1 class="cover-title">{{ meta.title|default('') }}</h1>
+  <div class="cover-rule"></div>
+  {% if meta.subtitle %}<div class="cover-sub">{{ meta.subtitle }}</div>{% endif %}
+  <div class="cover-meta">
+    {% if meta.author %}<b>{{ meta.author }}</b>{% endif %}
+    {% if meta.author and meta.date %} · {% endif %}
+    {% if meta.date %}{{ meta.date }}{% endif %}
+  </div>
+</section>
+{% endif %}
+
+{#- 用表格承载流式正文：thead 每页重绘=顶部留白，td 内边距=左右留白，
+    底部留白+页码由 Playwright 页脚承担。@page margin:0 保证米色铺满纸边。 -#}
+<table class="page">
+<thead><tr><td><div class="run-top"></div></td></tr></thead>
+<tbody><tr><td class="content">
+{{ toc_html|safe }}
+<main class="doc">
+{{ body_html|safe }}
+</main>
+</td></tr></tbody>
+<tfoot><tr><td><div class="run-bot"></div></td></tr></tfoot>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / local config
+providers.yaml
+*.key
+.env
+
+# Build artifacts
+*.pdf
+*.pptx
+!**/examples/*.pdf
+!**/examples/*.pptx
+test.pdf
+out.pptx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

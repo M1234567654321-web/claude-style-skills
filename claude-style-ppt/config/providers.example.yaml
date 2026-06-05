@@ -1,0 +1,34 @@
+# Claude 风格 PPT —— Provider 配置模板
+#
+# 首次运行会自动把本文件拷贝到用户配置目录：
+#   Windows:  %APPDATA%\claude-style-ppt\providers.yaml
+#   macOS/Linux:  ~/.config/claude-style-ppt/providers.yaml
+#
+# 密钥优先级：环境变量 > 本文件 api_key 字段 > 报错。
+# 推荐用环境变量，不要把真实密钥写进会进 git 的文件。
+
+image_generation:
+  primary:
+    provider: gemini
+    api_key_env: GEMINI_API_KEY          # 优先读此环境变量
+    api_key: ""                          # 兜底：直接填密钥（不推荐）
+    model: gemini-2.5-flash-image        # Nano Banana
+    base_url: ""                         # 走代理时填，如 https://your-proxy/v1
+    timeout_seconds: 60
+    max_retries: 1
+
+  fallback:
+    provider: unsplash
+    api_key_env: UNSPLASH_ACCESS_KEY
+    api_key: ""
+    timeout_seconds: 15
+
+  budget:
+    max_images_per_deck: 8
+    max_dollars_per_deck: 0.50
+
+cache:
+  # 留空则用默认：用户缓存目录 / claude-style-ppt / images
+  dir: ""
+  max_size_gb: 1
+  ttl_days: 90

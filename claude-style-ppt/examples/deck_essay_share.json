@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "meta": {
+    "title": "为什么我们仍需要慢阅读",
+    "subtitle": "一篇关于注意力的随笔",
+    "author": "高琪",
+    "date": "2026-05-31",
+    "language": "zh-CN",
+    "aspect_ratio": "16:9"
+  },
+  "overrides": { "density": "low" },
+  "options": { "page_numbers": true, "max_ai_images": 2 },
+  "slides": [
+    {
+      "index": 1,
+      "block_id": "covers/cover_quote",
+      "content": {
+        "quote": "我们抵抗的不是信息，而是信息的速度。",
+        "attribution": "—— 题记",
+        "title": "为什么我们仍需要慢阅读",
+        "subtitle": "一篇关于注意力的随笔"
+      }
+    },
+    {
+      "index": 2,
+      "block_id": "text/text_paragraph",
+      "content": {
+        "title": "被驯化的注意力",
+        "body": "每一次下拉刷新，都是一次对耐心的微小消耗。我们的眼睛学会了扫描，却逐渐忘记了凝视。屏幕用无穷的滚动喂养着一种焦躁：仿佛只要再翻一页，就会有更重要的东西出现。可真正重要的东西，往往需要停下来，一个字一个字地读。"
+      }
+    },
+    {
+      "index": 3,
+      "block_id": "text_image/image_bg_overlay",
+      "content": {
+        "title": "一盏灯，一本书，一个安静的夜晚",
+        "subtitle": "慢，是一种被遗忘的能力",
+        "image": {
+          "prompt": "a quiet warm-lit reading nook at night, an open book on a wooden table, soft amber lamp glow, muted tones, editorial illustration",
+          "fallback_keywords": ["reading", "book", "lamp", "night"],
+          "alt": "夜晚的阅读角落"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "block_id": "text/text_quote_block",
+      "content": {
+        "quote": "阅读的速度，决定了思想的深度。当我们放慢，文字才开始向我们交付它真正的重量。",
+        "attribution": "—— 关于阅读的笔记",
+        "context": "慢阅读不是效率的对立面，而是理解的前提"
+      }
+    },
+    {
+      "index": 5,
+      "block_id": "text/text_paragraph",
+      "content": {
+        "title": "重新学会停留",
+        "body": "慢阅读是一种刻意的练习。它要求我们关掉通知、合上其他标签页，把一段完整的时间交给一页纸。起初会不适，像久坐后第一次奔跑。但坚持下去，你会重新尝到那种久违的、沉入文字深处的安静——那是任何算法都无法推送给你的东西。"
+      }
+    },
+    {
+      "index": 6,
+      "block_id": "closings/thanks",
+      "content": {
+        "title": "慢慢读",
+        "subtitle": "愿你也有一段不被打扰的时间"
+      }
+    }
+  ]
+}

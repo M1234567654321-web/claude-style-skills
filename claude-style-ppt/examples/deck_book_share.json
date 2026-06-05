@@ -1,0 +1,110 @@
+{
+  "version": "1.0",
+  "meta": {
+    "title": "《沉默的大多数》共读",
+    "subtitle": "王小波杂文选读",
+    "author": "读书会",
+    "date": "2026-05-31",
+    "language": "zh-CN",
+    "aspect_ratio": "16:9"
+  },
+  "overrides": { "density": "low" },
+  "options": { "page_numbers": true, "max_ai_images": 1 },
+  "slides": [
+    {
+      "index": 1,
+      "block_id": "covers/cover_quote",
+      "content": {
+        "quote": "我活在世上，无非想要明白些道理，遇见些有趣的事。",
+        "attribution": "—— 王小波",
+        "title": "《沉默的大多数》共读",
+        "subtitle": "一场关于理性与有趣的对话"
+      }
+    },
+    {
+      "index": 2,
+      "block_id": "dividers/divider_numbered",
+      "content": {
+        "number": "01",
+        "title": "作者其人",
+        "subtitle": "一个特立独行的思考者"
+      }
+    },
+    {
+      "index": 3,
+      "block_id": "text/text_paragraph",
+      "content": {
+        "title": "为什么读王小波",
+        "body": "王小波的杂文有一种罕见的清醒。他厌恶一切宏大的、不容置疑的话语，偏爱用幽默和常识去拆解它们。在一个习惯于喧哗的时代，他选择做沉默的大多数中的一员——但他的沉默，是一种带着锋芒的清醒，而非随波逐流的麻木。"
+      }
+    },
+    {
+      "index": 4,
+      "block_id": "text/text_bullets",
+      "content": {
+        "title": "贯穿全书的三个母题",
+        "intro": "理解这三点，就理解了王小波的精神底色",
+        "items": [
+          "理性：拒绝被任何不容置疑的话语裹挟",
+          "有趣：把智慧当作一种生活方式而非工具",
+          "自由：思想的独立先于一切表达"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "block_id": "text/text_quote_block",
+      "content": {
+        "quote": "似乎所有的人都认为，自己的见解才是天下惟一正确的见解，这就使我很担忧。",
+        "attribution": "—— 《沉默的大多数》",
+        "context": "对话语霸权最温和也最有力的反问"
+      }
+    },
+    {
+      "index": 6,
+      "block_id": "text_image/image_right",
+      "content": {
+        "title": "沉默作为一种立场",
+        "body": "王小波说的沉默，不是无话可说，而是拒绝加入那场人人都在抢着发言、却无人真正倾听的合唱。沉默是为了保留独立判断的余地——在所有人都确信的时候，依然敢于说一句：我不确定。",
+        "image": {
+          "prompt": "a lone figure standing quietly in a crowd that is all facing the other way, muted warm tones, conceptual editorial illustration, paper texture",
+          "fallback_keywords": ["crowd", "individual", "silence"],
+          "alt": "人群中沉默的个体"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "block_id": "text/text_paragraph",
+      "content": {
+        "title": "留给今天的我们",
+        "body": "在一个表达成本前所未有低廉的时代，王小波的提醒反而更显珍贵：不是每一种沉默都是怯懦，也不是每一次发声都是勇敢。真正的难处，在于先把道理想明白，再决定要不要开口。这本书不提供答案，它只是让你重新学会提问。"
+      }
+    },
+    {
+      "index": 8,
+      "block_id": "text/text_quote_block",
+      "content": {
+        "quote": "一个人只拥有此生此世是不够的，他还应该拥有诗意的世界。",
+        "attribution": "—— 王小波"
+      }
+    },
+    {
+      "index": 9,
+      "block_id": "dividers/divider_numbered",
+      "content": {
+        "number": "02",
+        "title": "延伸与讨论",
+        "subtitle": "如果你还想再读一点"
+      }
+    },
+    {
+      "index": 10,
+      "block_id": "closings/thanks",
+      "content": {
+        "title": "谢谢共读",
+        "subtitle": "下次见 · 推荐继续读《我的精神家园》"
+      }
+    }
+  ]
+}

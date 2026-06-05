@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "meta": {
+    "title": "最小测试 deck",
+    "subtitle": "用于 smoke 测试",
+    "author": "测试",
+    "date": "2026-05-31",
+    "language": "zh-CN",
+    "aspect_ratio": "16:9"
+  },
+  "options": { "page_numbers": true, "max_ai_images": 8 },
+  "slides": [
+    {
+      "index": 1,
+      "block_id": "covers/cover_typography",
+      "content": {
+        "title": "暖纸时代",
+        "subtitle": "Claude 风格 PPT 试作"
+      }
+    },
+    {
+      "index": 2,
+      "block_id": "closings/thanks",
+      "content": {
+        "title": "谢谢",
+        "subtitle": "欢迎交流"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Claude 风格 PPT deck.json",
+  "type": "object",
+  "required": ["version", "meta", "slides"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "enum": ["1.0"] },
+    "meta": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "subtitle": { "type": "string" },
+        "author": { "type": "string" },
+        "date": { "type": "string" },
+        "language": { "type": "string", "default": "zh-CN" },
+        "aspect_ratio": { "type": "string", "enum": ["16:9", "4:3"], "default": "16:9" }
+      }
+    },
+    "overrides": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "accent_color": { "type": "string", "pattern": "^#?[0-9A-Fa-f]{6}$" },
+        "density": { "type": "string", "enum": ["low", "medium", "high"] },
+        "font_size_scale": { "type": "number", "minimum": 0.85, "maximum": 1.15 }
+      }
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "page_numbers": { "type": "boolean", "default": true },
+        "show_attribution": { "type": "boolean", "default": false },
+        "max_ai_images": { "type": "integer", "minimum": 0, "default": 8 },
+        "fail_on_missing_image": { "type": "boolean", "default": false },
+        "animations": { "type": "boolean", "default": false }
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["index", "block_id", "content"],
+        "additionalProperties": false,
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "block_id": { "type": "string", "minLength": 1 },
+          "content": { "type": "object" },
+          "notes": { "type": "string" },
+          "_meta": {
+            "type": "object",
+            "properties": {
+              "intent": { "type": "string" },
+              "source": {
+                "type": "string",
+                "enum": ["ai_generated", "user_supplied", "example_reuse"]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
