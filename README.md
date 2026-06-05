@@ -35,6 +35,26 @@
 
 ---
 
+## 👀 效果预览
+
+> 下面这套 PDF 与 PPT，就是用本仓库的两个 skill **生成它们自己的项目介绍**得到的 —— 一句需求，成品如下。
+> 想看完整版：[📄 示例 PDF](docs/sample.pdf) · [📊 示例 PPTX](docs/sample.pptx)（可下载，PPT 在 PowerPoint / WPS 里能直接编辑）。
+
+### 📊 claude-style-ppt 生成的演示（16:9 可编辑 .pptx）
+
+| | |
+|:--:|:--:|
+| ![PPT 封面](docs/preview-ppt-cover.png) | ![PPT 卡片页](docs/preview-ppt-cards.png) |
+| ![PPT 图标要点](docs/preview-ppt-points.png) | ![PPT 数字页](docs/preview-ppt-stat.png) |
+
+### 📄 claude-style-pdf 生成的文档（暖纸风 PDF）
+
+| | |
+|:--:|:--:|
+| ![PDF 封面](docs/preview-pdf-cover.png) | ![PDF 正文](docs/preview-pdf-content.png) |
+
+---
+
 ## 🌟 为什么你会喜欢它
 
 - **不是模板，是设计语言**：颜色、字体、间距、SVG 装饰成体系，改一处主题色全文档同步，不会有「套模板」的廉价感。
